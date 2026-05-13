@@ -1,0 +1,11 @@
+1. Giải thích tại sao đơn hàng lại bị cập nhật sai trạng thái dù tiền chưa trừ.
+
+Vì đơn hàng đang được đổi sang trạng thái PAID trước sau đó chương trính gặp lỗi nên tiền chưa trừ
+nhưng trạng thái bị thay đổi
+
+2. Vòng đời của Transaction đang bị thiếu những lệnh quan trọng nào?
+
+Transaction tx = session.beginTransaction();
+tx.commit();
+tx.rollback();
+
